@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessibility</title>
+</head>
+
+<body>
+
+    <button aria-label="Close window">✕</button>
+
+    <header>
+        <nav aria-label="Main menu">
+            <a href="#inicio">Home</a>
+            <a href="#productos">Products</a>
+        </nav>
+    </header>
+
+    <input type="search" aria-label="Product search" />
+    <br /><br />
+    <label for="password">Password:</label>
+    <input type="password" id="password" aria-describedby="password-help" />
+    <small id="password-help">Minimum 8 characters, include numbers and letters</small>
+    <br /><br />
+    <img src="grafico.jpg" alt="2024 Sales" aria-describedby="grafica-descripcion" />
+    <p id="grafica-descripcion">Sales increased by 40% in Q1</p>
+
+    <div role="main">
+        <h3>Main section content</h3>
+        <p>The most important content for this section goes here</p>
+    </div>
+
+    <div role="alert">Your session will expire in 5 minutes!</div>
+    
+</body>
+
+</html>

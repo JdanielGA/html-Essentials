@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validations</title>
+</head>
+
+<body>
+    <header>
+        <h1>Html forms validations with native attributes</h1>
+    </header>
+    <main>
+        <form action="#">
+            <div>
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="user@email.com" required>
+            </div>
+            <br>
+            <div>
+                <label for="phone">Phone number:</label>
+                <input type="tel" id="phone" name="phone" placeholder="3211234567" title="Pleas digit 10 numbers"
+                    pattern="[0-9]{10}" required>
+            </div>
+            <br>
+            <div>
+                <label for="amount">Amount:</label>
+                <input type="number" id="amount" name="amount" min="1" max="100" step="5" value="" required>
+            </div>
+            <br>
+            <div>
+                <label for="date">Date:</label>
+                <input type="date" id="date" name="date" min="2024-01-01" max="2025-12-31" required>
+            </div>
+            <br>
+            <div>
+                <label for="time">Time:</label>
+                <input type="time" id="time" name="time" required>
+            </div>
+            <br>
+            <div>
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" placeholder="Minimum 8 characters" minlength="8"
+                    required>
+            </div>g
+            <br>
+            <button type="submit">Submit</button>
+        </form>
+    </main>
+</body>
+
+</html>

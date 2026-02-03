@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Images</title>
+</head>
+
+<body>
+    <h1>Responsive Images</h1>
+    <h2>first option</h2>
+    <img src="pics/hero-400.jpg" alt="" srcset="pics/hero-400.jpg 400w,
+    pics/hero-800.jpg 800w,
+    pics/hero-1200.jpg 1200w
+    " sizes="(max-width: 1200px) 100vw, 600px">
+    <br>
+    <h2>second option</h2>
+    <picture>
+        <source media="(min-width: 768px)" srcset="pics/banner-desktop-800x400.jpg">
+        <source media="(min-width: 480px)" srcset="pics/banner-tablet-600x300.jpg">
+        <img src="pics/banner-movil-400x200.jpg" alt="Responsive Banner">
+    </picture>
+    <br>
+    <h2>third option</h2>
+    <img
+    src="pics/producto-600.jpg"
+    alt="Main Product Image"
+    srcset="pics/producto-300.jpg 300w, pics/producto-600.jpg 600w"
+    sizes="(max-width: 600px) 100vw, 600px"
+    loading="lazy"
+    decoding="async"
+    width="600"
+    height="400"
+    >
+</body>
+
+</html>

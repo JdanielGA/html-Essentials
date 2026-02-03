@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- lang indicates the language of the document -->
+
+<head>
+    <!-- Character encoding for the document. It should be set to UTF-8 to support all characters. -->
+    <meta charset="UTF-8">
+    <!-- This is really important for responsive design (Google uses mobile-first indexing) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <!-- The title is one of the most important SEO elements.
+        - 50 to 60 characters is the ideal length for SEO titles.
+        - Include primary keywords towards the beginning.
+        - Make it compelling to encourage clicks.-->
+    <title>SEO Best Practices</title>
+    <!-- Meta description provides a summary of the page content.
+        - Should be between 150-160 characters.
+        - Include relevant keywords naturally.
+        - Make it engaging to improve click-through rates. -->
+    <meta name="description" content="Learn the best SEO practices to improve your website's visibility and ranking on search engines.">
+    <!-- Meta keywords are less important for SEO nowadays, but can still be included.
+        - Use relevant keywords that accurately reflect the content of the page, Use 5 to 10 keywords.
+        - Avoid keyword stuffing. -->
+    <meta name="keywords" content="SEO, Search Engine Optimization, SEO Best Practices, Website Ranking, SEO Tips">
+    <!-- Author information is not as critical for SEO, but can be included. -->
+    <meta name="author" content="Name of the Author or Organization">
+    <!-- Robots meta tag can be used to control crawling and indexing.
+        - "index, follow" is the default behavior.
+        - Use "noindex" to prevent indexing of the page.
+        - Use "nofollow" to prevent following links on the page. -->
+    <meta name="robots" content="index, follow">
+    <!-- Canonical link to avoid duplicate content issues.
+        - Points to the preferred version of a webpage.
+        - Example: with or without www, http, https, Parameters -->
+    <link rel="canonical" href="https://www.example.com/seo-best-practices">
+    <!-- Open Graph meta tags for better social media sharing.
+        - Title, description, and image for social media previews. -->
+    <meta property="og:title" content="SEO Best Practices">
+    <meta property="og:description" content="Learn the best SEO practices to improve your website's visibility and ranking on search engines.">
+    <meta property="og:image" content="https://www.example.com/images/seo-best-practices.jpg">
+    <meta property="og:url" content="https://www.example.com/seo-best-practices">
+    <meta property="og:type" content="website">
+    <!-- Favicon for the website. It is the icon displayed in the browser tab. -->
+    <link rel="icon" type="image/x-icon" href="https://www.example.com/favicon.ico">
+</head>
+
+<body>
+    <!-- Use always "Semantic Structure". This is very important for SEO. -->
+    <header>
+        <!-- Main heading of the page. There should be only one H1 per page. Here usually is the company or organization LOGO -->
+        <a href="/" aria-label="Go to the home page">
+            <img src="/logo.svg" alt="Example Organization Logo" width="200" height="50">
+        </a>
+        <!-- Nav: Primary Navigation Links
+                - aria/label helps to accessibility and SEO
+                - Use descriptive link text for all links -->
+        <nav aria-label="Primary Navigation">
+            <ul>
+                <li><a href="/index.html">Home</a></li>
+                <li><a href="/about-us.html">About Us</a></li>
+                <li><a href="/services.html">Services</a></li>
+                <li><a href="/contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main content area -->
+    <main>
+        <!-- Remember, A good SEO practice has only one H1 per page -->
+        <h1>SEO Best Practices</h1>
+        <!-- Structure the content with appropriate hierarchy -->
+        <section>
+            <article>
+                <h2>Introduction to SEO</h2>
+                <p>Search Engine Optimization (SEO) is the practice of optimizing your website to rank higher in search engine results pages (SERPs). This involves various strategies and techniques to improve the visibility and relevance of your content.</p>
+
+                <h2>Keyword Research</h2>
+                <p>Effective keyword research is crucial for SEO success. Identify relevant keywords that your target audience is searching for and incorporate them naturally into your content, titles, and meta descriptions.</p>
+
+                <h2>On-Page SEO</h2>
+                <p>On-page SEO involves optimizing individual web pages to rank higher. This includes using proper heading tags (H1, H2, H3), optimizing images with alt text, and ensuring a clean URL structure.</p>
+
+                <h2>Technical SEO</h2>
+                <p>Technical SEO focuses on improving the technical aspects of your website, such as site speed, mobile-friendliness, secure connections (HTTPS), and proper indexing by search engines.</p>
+
+                <h2>Content Quality</h2>
+                <p>High-quality, relevant content is essential for SEO. Create valuable content that addresses the needs of your audience, encourages engagement, and establishes your authority in your niche.</p>
+
+                <h2>Image Optimization</h2>
+                <!-- Optimized images is critical for SEO -->
+                <img src="https://www.example.com/optimized-image.jpg" alt="Description of the optimized image" title="Optimized Image" width="600" height="400" loading="lazy">
+                <!-- Use the "loading" attribute to defer loading of offscreen images. This improves page load performance and user experience. -->
+                <!-- Rules for Image Optimization -->
+                <h3>Best Practices for Image Optimization</h3>
+                <ul>
+                    <li>Use descriptive, keyword-rich file names for images.</li>
+                    <li>Compress images to reduce file size without sacrificing quality.</li>
+                    <li>Implement responsive images using the "srcset" attribute.</li>
+                    <li>Provide meaningful alt text for all images.</li>
+                </ul>
+
+                <!-- Internal Linking: They distribute SEO authority -->
+                <h2>Link Building</h2>
+                <p>Building high-quality backlinks from reputable websites can significantly boost your SEO. Focus on earning links through guest blogging, partnerships, and creating shareable content.</p>
+                <a href="/full-topic-guide">Full guide about a specific topic</a>
+                <!-- ❌ Wrong: Generic links -->
+                <!-- <a href="https://www.example.com/page-1">Click here</a>
+                     <a href="https://www.example.com/info">More info</a>-->
+
+                <!-- More good practices -->
+                <h3>Another subtitle</h3>
+                <ul>
+                    <li>Ensure your website is mobile-friendly.</li>
+                    <li>Use schema markup to enhance search listings.</li>
+                    <li>Regularly update your content to keep it fresh and relevant.</li>
+                </ul>
+
+                <!-- Media Content as videos or audios-->
+                <h2>Media Content</h2>
+                <p>Incorporating media content such as videos and audios can increase user engagement and improve SEO. Ensure that media files are optimized for fast loading and include relevant metadata.</p>
+                <p>Good media will capture attention, convey information effectively, and encourage sharing, and ensures a longer user engagement on your site.</p>
+                <video controls width="100%" height="auto" poster="/video-thumbnail.jpg">
+                    <source src="https://www.example.com/seo-best-practices-video.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+
+                <!-- Related content: improves internal linking -->
+                <aside>
+                    <h2>Related Articles</h2>
+                    <ul>
+                        <li><a href="/seo-content-strategy.html">SEO Content Strategy</a></li>
+                        <li><a href="/link-building-techniques.html">Link Building Techniques</a></li>
+                        <li><a href="/technical-seo-checklist.html">Technical SEO Checklist</a></li>
+                    </ul>
+                </aside>
+            </article>
+        </section>
+
+        <!-- FAQ Section can appear in google searches -->
+        <section>
+            <h3>Frequently Asked Questions (FAQ)</h3>
+            <dl>
+                <dt>What is SEO?</dt>
+                <dd>SEO stands for Search Engine Optimization. It is the practice of optimizing your website to improve its visibility on search engines like Google.</dd>
+
+                <dt>Why is SEO important?</dt>
+                <dd>SEO is important because it helps increase organic traffic to your website, improves user experience, and enhances brand credibility.</dd>
+
+                <dt>How long does it take to see results from SEO?</dt>
+                <dd>SEO is a long-term strategy, and it can take several months to see significant results. However, some improvements may be noticeable within a few weeks.</dd>
+            </dl>
+        </section>
+    </main>
+
+    <!-- Footer with additional navigation and information -->
+    <footer>
+        <p>&copy; 2024 Example Organization. All rights reserved.</p>
+        <nav aria-label="Footer Navigation">
+            <ul>
+                <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+                <li><a href="/terms-of-service.html">Terms of Service</a></li>
+                <li><a href="/sitemap.xml">Sitemap</a></li>
+            </ul>
+        </nav>
+    </footer>
+
+</body>
+
+</html>
